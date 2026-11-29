@@ -13395,6 +13395,25 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005689031",
+        "journal_date":"2026-11-01",
+        "entry_number":"JE -000715",
+        "reference_number":"غرامة علي موظف عن طريق الافادة من استاذ ابراهيم الهوساوي ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"غرامة علي موظف عن طريق الافادة من استاذ ابراهيم الهوساوي ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":500.0,
+        "bcy_total":500.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-29T12:18:57+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
         "journal_id":"5975823000005390001",
         "journal_date":"2026-11-06",
         "entry_number":"JE -000701",
