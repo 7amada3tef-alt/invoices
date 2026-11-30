@@ -13621,5 +13621,119 @@
         "last_modified_time":"2026-11-28T12:30:45+0300",
         "created_by_id":"",
         "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005692003",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000717",
+        "reference_number":"اطفاء مصروف االتأمين الطبي للموظفين من 02-07-2026 الى 30-06-2027",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اطفاء مصروف االتأمين الطبي للموظفين من 02-07-2026 الى 30-06-2027",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":23526.0,
+        "bcy_total":23526.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T11:53:37+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005694002",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000716",
+        "reference_number":"مكافاة موظفين مستحقة - 2026-2027",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"مكافاة موظفين مستحقة - 2026-2027",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":35953.17,
+        "bcy_total":35953.17,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T11:46:25+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005694022",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000718",
+        "reference_number":"اطفاء مصروف الايجار من 15-11-2026 الى 14-05-2026",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اطفاء مصروف الابجار من 15-11-2026 الى 14-05-2026",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":10867.0,
+        "bcy_total":10867.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T12:46:02+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005695001",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000719",
+        "reference_number":"مخصص نهاية الخدمة",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"مخصص نهاية الخدمة",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":10300.0,
+        "bcy_total":10300.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T13:33:21+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005698074",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000721",
+        "reference_number":"تحويل من حساب تكامل الي حساب اوج ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"تحويل من حساب تكامل الي حساب اوج ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":1500000.0,
+        "bcy_total":1500000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T16:33:34+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005699003",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000720",
+        "reference_number":"Mansor Aljapri Labor Office & Iqama 6M - 2142715958",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Mansor Aljapri Labor Office & Iqama 6M - 2142715958",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":201.08,
+        "bcy_total":201.08,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-11-30T15:22:15+0300",
+        "created_by_id":"",
+        "created_by_name":""
     }
 ]
