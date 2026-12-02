@@ -132928,6 +132928,230 @@
         "journal_id":"5975823000005689031"
     },
     {
+        "line_id":"5975823000005725174",
+        "account_id":"5975823000000101921",
+        "customer_id":"",
+        "item_order":1,
+        "customer_name":"",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من حساب اوج التنموية ",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":10000.0,
+        "bcy_amount":10000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005725168"
+    },
+    {
+        "line_id":"5975823000005725175",
+        "account_id":"5975823000000100103",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Ghadan  - شركة التنمية وغدن للتجارة",
+        "account_code":"121212",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000100103",
+            "account_id":"5975823000000100103",
+            "text":"Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_name":"Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_code":"121212",
+            "account_label":"[ 121212 ] Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_type":"other_current_asset",
+            "account_type_formatted":"Other Current Asset",
+            "account_specific_type_formatted":"Other Current Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من حساب اوج التنموية ",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":10000.0,
+        "bcy_amount":10000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005725168"
+    },
+    {
+        "line_id":"5975823000005725190",
+        "account_id":"5975823000000101921",
+        "customer_id":"",
+        "item_order":1,
+        "customer_name":"",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من حساب اوج التنموية ",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":5000.0,
+        "bcy_amount":5000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005725184"
+    },
+    {
+        "line_id":"5975823000005725191",
+        "account_id":"5975823000000100103",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Ghadan  - شركة التنمية وغدن للتجارة",
+        "account_code":"121212",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000100103",
+            "account_id":"5975823000000100103",
+            "text":"Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_name":"Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_code":"121212",
+            "account_label":"[ 121212 ] Ghadan  - شركة التنمية وغدن للتجارة",
+            "account_type":"other_current_asset",
+            "account_type_formatted":"Other Current Asset",
+            "account_specific_type_formatted":"Other Current Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من حساب اوج التنموية ",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":5000.0,
+        "bcy_amount":5000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005725184"
+    },
+    {
         "line_id":"5975823000005390011",
         "account_id":"5975823000000101273",
         "customer_id":"",
@@ -135568,5 +135792,241 @@
 
         },
         "journal_id":"5975823000005699003"
+    },
+    {
+        "line_id":"5975823000005703020",
+        "account_id":"5975823000000101273",
+        "customer_id":"",
+        "item_order":1,
+        "customer_name":"",
+        "account_name":"Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي",
+        "account_code":"610203",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000101273",
+            "account_id":"5975823000000101273",
+            "text":"Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي",
+            "account_name":"Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي",
+            "account_code":"610203",
+            "account_label":"[ 610203 ] Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي",
+            "account_type":"expense",
+            "account_type_formatted":"Expense",
+            "account_specific_type_formatted":"Expense",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":708.33,
+        "bcy_amount":708.33,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+            {
+                "tag_option_id":"5975823000000140003",
+                "is_tag_mandatory":false,
+                "tag_name":"Cost Center - Takamull",
+                "tag_id":"5975823000000000333",
+                "tag_option_name":"8000011 - المصاريف العمومية والادارية تكامل"
+            }
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005703010"
+    },
+    {
+        "line_id":"5975823000005703021",
+        "account_id":"5975823000000101267",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Iqama renewal - 610202 - تجديد اقامات",
+        "account_code":"610202",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000101267",
+            "account_id":"5975823000000101267",
+            "text":"Iqama renewal - 610202 - تجديد اقامات",
+            "account_name":"Iqama renewal - 610202 - تجديد اقامات",
+            "account_code":"610202",
+            "account_label":"[ 610202 ] Iqama renewal - 610202 - تجديد اقامات",
+            "account_type":"expense",
+            "account_type_formatted":"Expense",
+            "account_specific_type_formatted":"Expense",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":95.0,
+        "bcy_amount":95.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+            {
+                "tag_option_id":"5975823000000140003",
+                "is_tag_mandatory":false,
+                "tag_name":"Cost Center - Takamull",
+                "tag_id":"5975823000000000333",
+                "tag_option_name":"8000011 - المصاريف العمومية والادارية تكامل"
+            }
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005703010"
+    },
+    {
+        "line_id":"5975823000005703022",
+        "account_id":"5975823000000102705",
+        "customer_id":"",
+        "item_order":3,
+        "customer_name":"",
+        "account_name":"Prepaid Iqama Fee - 120606 - رسوم إقامة مدفوعة مقدما",
+        "account_code":"120606",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000102705",
+            "account_id":"5975823000000102705",
+            "text":"Prepaid Iqama Fee - 120606 - رسوم إقامة مدفوعة مقدما",
+            "account_name":"Prepaid Iqama Fee - 120606 - رسوم إقامة مدفوعة مقدما",
+            "account_code":"120606",
+            "account_label":"[ 120606 ] Prepaid Iqama Fee - 120606 - رسوم إقامة مدفوعة مقدما",
+            "account_type":"other_current_asset",
+            "account_type_formatted":"Other Current Asset",
+            "account_specific_type_formatted":"Other Current Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":95.0,
+        "bcy_amount":95.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005703010"
+    },
+    {
+        "line_id":"5975823000005703023",
+        "account_id":"5975823000000301037",
+        "customer_id":"",
+        "item_order":4,
+        "customer_name":"",
+        "account_name":"Prepaid Labor Office Fee - 120607 - رسوم مكتب العمل مدفوعة مقدما",
+        "account_code":"120607",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000301037",
+            "account_id":"5975823000000301037",
+            "text":"Prepaid Labor Office Fee - 120607 - رسوم مكتب العمل مدفوعة مقدما",
+            "account_name":"Prepaid Labor Office Fee - 120607 - رسوم مكتب العمل مدفوعة مقدما",
+            "account_code":"120607",
+            "account_label":"[ 120607 ] Prepaid Labor Office Fee - 120607 - رسوم مكتب العمل مدفوعة مقدما",
+            "account_type":"other_current_asset",
+            "account_type_formatted":"Other Current Asset",
+            "account_specific_type_formatted":"Other Current Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":708.33,
+        "bcy_amount":708.33,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005703010"
     }
 ]
