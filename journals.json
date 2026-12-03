@@ -13214,12 +13214,12 @@
         "notes":"مخصص نهاية الخدمة",
         "journal_type":"both",
         "entity_type":"journal",
-        "total":10300.0,
-        "bcy_total":10300.0,
+        "total":8482.97,
+        "bcy_total":8482.97,
         "tags":[
 
         ],
-        "last_modified_time":"2026-10-30T13:28:47+0300",
+        "last_modified_time":"2026-12-02T11:17:59+0300",
         "created_by_id":"",
         "created_by_name":""
     },
@@ -13390,7 +13390,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-11-11T12:10:17+0300",
+        "last_modified_time":"2026-12-02T11:24:08+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
@@ -13727,12 +13727,12 @@
         "notes":"مخصص نهاية الخدمة",
         "journal_type":"both",
         "entity_type":"journal",
-        "total":10300.0,
-        "bcy_total":10300.0,
+        "total":8209.33,
+        "bcy_total":8209.33,
         "tags":[
 
         ],
-        "last_modified_time":"2026-11-30T13:33:21+0300",
+        "last_modified_time":"2026-12-02T11:19:10+0300",
         "created_by_id":"",
         "created_by_name":""
     },
@@ -13773,6 +13773,44 @@
         "last_modified_time":"2026-11-30T15:22:15+0300",
         "created_by_id":"",
         "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005730054",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000725",
+        "reference_number":"فرق اهلاك كمبيوتر في شهر نوفمبر 2026",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"فرق اهلاك كمبيوتر في شهر نوفمبر 2026",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":2.81,
+        "bcy_total":2.81,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-02T10:29:44+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005730084",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000726",
+        "reference_number":"فرق اهلاك اثاث في شهر نوفمبر 2026",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"فرق اهلاك اثاث في شهر نوفمبر 2026",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":0.58,
+        "bcy_total":0.58,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-02T10:35:08+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
     },
     {
         "journal_id":"5975823000005703010",

@@ -131431,8 +131431,8 @@
         "line_item_taxes":[
 
         ],
-        "amount":10300.0,
-        "bcy_amount":10300.0,
+        "amount":8482.97,
+        "bcy_amount":8482.97,
         "project_name":"",
         "project_id":"",
         "tags":[
@@ -131493,8 +131493,8 @@
         "line_item_taxes":[
 
         ],
-        "amount":10300.0,
-        "bcy_amount":10300.0,
+        "amount":8482.97,
+        "bcy_amount":8482.97,
         "project_name":"",
         "project_id":"",
         "tags":[
@@ -132749,7 +132749,13 @@
         "project_name":"",
         "project_id":"",
         "tags":[
-
+            {
+                "tag_option_id":"5975823000000140003",
+                "is_tag_mandatory":false,
+                "tag_name":"Cost Center - Takamull",
+                "tag_id":"5975823000000000333",
+                "tag_option_name":"8000011 - المصاريف العمومية والادارية تكامل"
+            }
         ],
         "item_custom_fields":[
 
@@ -135368,8 +135374,8 @@
         "line_item_taxes":[
 
         ],
-        "amount":10300.0,
-        "bcy_amount":10300.0,
+        "amount":8209.33,
+        "bcy_amount":8209.33,
         "project_name":"",
         "project_id":"",
         "tags":[
@@ -135430,8 +135436,8 @@
         "line_item_taxes":[
 
         ],
-        "amount":10300.0,
-        "bcy_amount":10300.0,
+        "amount":8209.33,
+        "bcy_amount":8209.33,
         "project_name":"",
         "project_id":"",
         "tags":[
@@ -135792,6 +135798,242 @@
 
         },
         "journal_id":"5975823000005699003"
+    },
+    {
+        "line_id":"5975823000005730061",
+        "account_id":"5975823000000102847",
+        "customer_id":"",
+        "item_order":1,
+        "customer_name":"",
+        "account_name":"Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي",
+        "account_code":"810007",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000102847",
+            "account_id":"5975823000000102847",
+            "text":"Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي",
+            "account_name":"Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي",
+            "account_code":"810007",
+            "account_label":"[ 810007 ] Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي",
+            "account_type":"expense",
+            "account_type_formatted":"Expense",
+            "account_specific_type_formatted":"Expense",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"فرق اهلاك كمبيوتر في شهر نوفمبر 2026",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":2.81,
+        "bcy_amount":2.81,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+            {
+                "tag_option_id":"5975823000000140003",
+                "is_tag_mandatory":false,
+                "tag_name":"Cost Center - Takamull",
+                "tag_id":"5975823000000000333",
+                "tag_option_name":"8000011 - المصاريف العمومية والادارية تكامل"
+            }
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005730054"
+    },
+    {
+        "line_id":"5975823000005730062",
+        "account_id":"5975823000000290193",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Acc Dep - Computers - 111007 - مجمع اهلاك اجهزة حاسب الي",
+        "account_code":"111007",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000290193",
+            "account_id":"5975823000000290193",
+            "text":"Acc Dep - Computers - 111007 - مجمع اهلاك اجهزة حاسب الي",
+            "account_name":"Acc Dep - Computers - 111007 - مجمع اهلاك اجهزة حاسب الي",
+            "account_code":"111007",
+            "account_label":"[ 111007 ] Acc Dep - Computers - 111007 - مجمع اهلاك اجهزة حاسب الي",
+            "account_type":"fixed_asset",
+            "account_type_formatted":"Fixed Asset",
+            "account_specific_type_formatted":"Fixed Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"فرق اهلاك كمبيوتر في شهر نوفمبر 2026",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":2.81,
+        "bcy_amount":2.81,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005730054"
+    },
+    {
+        "line_id":"5975823000005730092",
+        "account_id":"5975823000000102907",
+        "customer_id":"",
+        "item_order":1,
+        "customer_name":"",
+        "account_name":"Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات",
+        "account_code":"810008",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000102907",
+            "account_id":"5975823000000102907",
+            "text":"Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات",
+            "account_name":"Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات",
+            "account_code":"810008",
+            "account_label":"[ 810008 ] Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات",
+            "account_type":"expense",
+            "account_type_formatted":"Expense",
+            "account_specific_type_formatted":"Expense",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"فرق اهلاك اثاث في شهر نوفمبر 2026",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":0.58,
+        "bcy_amount":0.58,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+            {
+                "tag_option_id":"5975823000000140003",
+                "is_tag_mandatory":false,
+                "tag_name":"Cost Center - Takamull",
+                "tag_id":"5975823000000000333",
+                "tag_option_name":"8000011 - المصاريف العمومية والادارية تكامل"
+            }
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005730084"
+    },
+    {
+        "line_id":"5975823000005730093",
+        "account_id":"5975823000000290205",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Acc Dep - Furniture - 111008 - مجمع اهلاك الاثاث والمفروشات",
+        "account_code":"111008",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000290205",
+            "account_id":"5975823000000290205",
+            "text":"Acc Dep - Furniture - 111008 - مجمع اهلاك الاثاث والمفروشات",
+            "account_name":"Acc Dep - Furniture - 111008 - مجمع اهلاك الاثاث والمفروشات",
+            "account_code":"111008",
+            "account_label":"[ 111008 ] Acc Dep - Furniture - 111008 - مجمع اهلاك الاثاث والمفروشات",
+            "account_type":"fixed_asset",
+            "account_type_formatted":"Fixed Asset",
+            "account_specific_type_formatted":"Fixed Asset",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"فرق اهلاك اثاث في شهر نوفمبر 2026",
+        "debit_or_credit":"credit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":0.58,
+        "bcy_amount":0.58,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005730084"
     },
     {
         "line_id":"5975823000005703020",

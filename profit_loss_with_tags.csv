@@ -369,7 +369,7 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Cleaning - 530103 - نظافة,530103,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,Cleaning - 530103 - نظافة,530103,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,Cleaning - 530103 - نظافة,530103,0.0
-Overall,Overall,Cost of Goods Sold,Co-operators fees - 520103 - اتعاب متعاوني مشاريع,520103,1657996.43
+Overall,Overall,Cost of Goods Sold,Co-operators fees - 520103 - اتعاب متعاوني مشاريع,520103,1646746.43
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Co-operators fees - 520103 - اتعاب متعاوني مشاريع,520103,98110.0
 Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Co-operators fees - 520103 - اتعاب متعاوني مشاريع,520103,0.0
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,Co-operators fees - 520103 - اتعاب متعاوني مشاريع,520103,0.0
@@ -619,7 +619,7 @@ Cost Center - Takamull,8025100 - مشروع منظومة عمل إدارة در�
 Cost Center - Takamull,8025110 - مشروع خارطة الاستثمار الاجتماعي في قطاع الشباب,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,9226.88
 Cost Center - Takamull,8025120 - مشروع تقديم خدمات استشارية لأكاديمية الفوزان,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,0.0
 Cost Center - Takamull,8026010 - تأسيس وحدة الاستثمار الاجتماعي مع جمعية متلازمة النجاح,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,10231.89
-Cost Center - Takamull,8026020 - التأهيل للتوظيف,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,1727485.0
+Cost Center - Takamull,8026020 - التأهيل للتوظيف,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,1742485.0
 Cost Center - Takamull,8026030 - حاضنة أثر الطاقة الاجتماعية,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,29114.64
 Cost Center - Takamull,8026040 - مهارات المستقبل,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,58408.05
 Cost Center - Takamull,8026050 - تطوير ونمذجة المسار الاستراتيجي مع مؤسسة السبيعي الخيرية,Cost of Goods Sold,Consultation fees - 520108 - اتعاب استشارات,520108,0.0
@@ -776,8 +776,8 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
-Overall,Overall,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,174784.6
-Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,174784.6
+Overall,Overall,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,170876.9
+Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,170876.9
 Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,0.0
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Cost of Goods Sold,End of service benefits - 510105 - مكافاة نهاية الخدمة,510105,0.0
@@ -3218,10 +3218,10 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Co-operators fees - 620103 - اتعاب متعاوني مشاريع,620103,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Co-operators fees - 620103 - اتعاب متعاوني مشاريع,620103,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Co-operators fees - 620103 - اتعاب متعاوني مشاريع,620103,0.0
-Overall,Overall,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,56156.0
+Overall,Overall,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,67406.0
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,0.0
 Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,0.0
-Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,32156.0
+Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,43406.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,0.0
 Cost Center - Takamull,8000050 - الاتصال المؤسسي تكامل,Operating Expense,Co-operators fees - 720103 - اتعاب متعاوني مشاريع,720103,0.0
@@ -3514,10 +3514,10 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Consultants fees - 620101 - اتعاب مستشارين,620101,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Consultants fees - 620101 - اتعاب مستشارين,620101,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Consultants fees - 620101 - اتعاب مستشارين,620101,0.0
-Overall,Overall,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,36718.36
+Overall,Overall,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,47968.36
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,0.0
 Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,0.0
-Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,36718.36
+Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,47968.36
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,0.0
 Cost Center - Takamull,8000050 - الاتصال المؤسسي تكامل,Operating Expense,Consultants fees - 720101 - اتعاب مستشارين,720101,0.0
@@ -3662,9 +3662,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
-Overall,Overall,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29287.26
+Overall,Overall,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29284.45
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29240.9
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29238.09
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
@@ -3736,9 +3736,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
-Overall,Overall,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.04
+Overall,Overall,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.62
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.04
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.62
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
@@ -4182,7 +4182,7 @@ Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات ا�
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,End of service benefits - 610105 - مكافاة نهاية الخدمة,610105,0.0
 Overall,Overall,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,5033.81
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,0.0
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,5033.81
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Equipment and decorations for workshops and meetings - 620804 - تجهيزات وديكورات ورش عمل وملتقيات,620804,0.0
