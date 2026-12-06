@@ -13813,6 +13813,44 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005749004",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000727",
+        "reference_number":"اغلاق الايراد المقدم لشهر نوفمبر",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اغلاق الايراد المقدم لشهر نوفمبر",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":155000.0,
+        "bcy_total":155000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T10:10:53+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749036",
+        "journal_date":"2026-11-30",
+        "entry_number":"JE -000728",
+        "reference_number":"خدمات بنكية - نوفمبر 2026",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"خدمات بنكية - نوفمبر 2026",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":16.1,
+        "bcy_total":16.1,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T12:21:53+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
         "journal_id":"5975823000005703010",
         "journal_date":"2026-12-01",
         "entry_number":"JE -000722",
@@ -13828,6 +13866,139 @@
 
         ],
         "last_modified_time":"2026-12-01T11:14:46+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000005749052",
+        "journal_date":"2026-12-01",
+        "entry_number":"JE -000729",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:08:44+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749072",
+        "journal_date":"2026-12-03",
+        "entry_number":"JE -000730",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:09:02+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749092",
+        "journal_date":"2026-12-03",
+        "entry_number":"JE -000731",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:09:18+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749112",
+        "journal_date":"2026-12-03",
+        "entry_number":"JE -000732",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:09:37+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749132",
+        "journal_date":"2026-12-03",
+        "entry_number":"JE -000733",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:09:53+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005749152",
+        "journal_date":"2026-12-03",
+        "entry_number":"JE -000734",
+        "reference_number":"حوالة واردة من الموارد البشرية  ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"حوالة واردة من الموارد البشرية  ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":3000.0,
+        "bcy_total":3000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T13:10:08+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005754001",
+        "journal_date":"2026-12-06",
+        "entry_number":"JE -000735",
+        "reference_number":"تجديد اقامة محمد عباس ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"تجديد اقامة محمد عباس ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":862.5,
+        "bcy_total":862.5,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-06T15:04:42+0300",
         "created_by_id":"",
         "created_by_name":""
     }

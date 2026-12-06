@@ -147,7 +147,7 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
-Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,8955677.93
+Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,9110677.93
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -171,11 +171,11 @@ Cost Center - Takamull,8025060 - مجموعات عمل التطوع التكاف
 Cost Center - Takamull,8025070 - سفر الإفطار في الحرم المكي,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,101714.2
 Cost Center - Takamull,8025080 - سوق الدار,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,200000.0
 Cost Center - Takamull,8025090 - هاكاثون الوعي المعرفي,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
-Cost Center - Takamull,8025100 - مشروع منظومة عمل إدارة دراسات الحالة,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,972094.03
-Cost Center - Takamull,8025110 - مشروع خارطة الاستثمار الاجتماعي في قطاع الشباب,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,34503.78
+Cost Center - Takamull,8025100 - مشروع منظومة عمل إدارة دراسات الحالة,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1022094.03
+Cost Center - Takamull,8025110 - مشروع خارطة الاستثمار الاجتماعي في قطاع الشباب,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,39503.78
 Cost Center - Takamull,8025120 - مشروع تقديم خدمات استشارية لأكاديمية الفوزان,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,264000.0
 Cost Center - Takamull,8026010 - تأسيس وحدة الاستثمار الاجتماعي مع جمعية متلازمة النجاح,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
-Cost Center - Takamull,8026020 - التأهيل للتوظيف,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,501584.09
+Cost Center - Takamull,8026020 - التأهيل للتوظيف,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,601584.09
 Cost Center - Takamull,8026030 - حاضنة أثر الطاقة الاجتماعية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center - Takamull,8026040 - مهارات المستقبل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1403562.87
 Cost Center - Takamull,8026050 - تطوير ونمذجة المسار الاستراتيجي مع مؤسسة السبيعي الخيرية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -3033,9 +3033,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Bank Fees and Charges,,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Bank Fees and Charges,,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Bank Fees and Charges,,0.0
-Overall,Overall,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,10908.47
+Overall,Overall,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,10924.57
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,9582.01
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,9598.11
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Bank service charges - 630105 - خدمات بنكية,630105,0.0
@@ -4735,9 +4735,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Internet - 621303 - انترنت,621303,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Internet - 621303 - انترنت,621303,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Internet - 621303 - انترنت,621303,0.0
-Overall,Overall,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,1449.21
+Overall,Overall,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,1503.38
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,799.17
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,853.34
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,650.04
@@ -4772,9 +4772,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Iqama renewal - 610202 - تجديد اقامات,610202,0.0
-Overall,Overall,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,14316.74
+Overall,Overall,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,15125.07
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,5816.66
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,6624.99
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Labor office fees - 610203 - رسوم مكتب العمل والمقابل المالي,610203,8500.08
@@ -6252,9 +6252,9 @@ Cost Center - Takamull,8026070 - الاتفاقية الإطارية لتنفي�
 Cost Center - Takamull,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Zoom subscription - 621405 - اشتراك موقع Zoom,621405,0.0
 Cost Center - Takamull,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Zoom subscription - 621405 - اشتراك موقع Zoom,621405,0.0
 Cost Center - Takamull,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Zoom subscription - 621405 - اشتراك موقع Zoom,621405,0.0
-Overall,Overall,Non Operating Income,Othe revenue - إيرادات أخرى,422,154682.88
+Overall,Overall,Non Operating Income,Othe revenue - إيرادات أخرى,422,172682.88
 Cost Center - Takamull,8000010 - تسوية مراكز التكلفة تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,0.0
-Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,154682.88
+Cost Center - Takamull,8000011 - المصاريف العمومية والادارية تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,172682.88
 Cost Center - Takamull,8000020 - مصاريف بيعية وتسويقية تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,0.0
 Cost Center - Takamull,8000030 - تدريب وتطوير تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,0.0
 Cost Center - Takamull,8000040 - مكتب ادارة المشاريع تكامل,Non Operating Income,Othe revenue - إيرادات أخرى,422,0.0
