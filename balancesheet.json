@@ -661,18 +661,18 @@
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 1353966.91,
+          "total": 1373966.91,
           "total_label": "Total Liabilities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": 1179523.9,
+              "total": 1199523.9,
               "total_label": "Total Current Liabilities",
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 289339.84,
+                  "total": 309339.84,
                   "account_id": "5975823000000000373",
                   "depth": 0,
                   "previous_values": [],
@@ -792,12 +792,12 @@
           "previous_total": []
         },
         {
-          "total": 5110424.44,
+          "total": 5090424.44,
           "total_label": "Total Equities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": -288700.87,
+              "total": -308700.87,
               "account_id": "",
               "previous_values": [],
               "name": "Current Year Earnings",
@@ -857,12 +857,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-06",
-    "to_date": "2026-12-06",
+    "as_of_date": "2026-12-08",
+    "to_date": "2026-12-08",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "06 Dec 2026 08:43 PM",
+    "last_accessed_time_formatted": "08 Dec 2026 01:28 AM",
     "select_columns": [
       {
         "field": "name",
@@ -891,9 +891,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "06 Dec 2026",
-        "from_date": "2026-12-06",
-        "to_date": "2026-12-06"
+        "date_range_label": "08 Dec 2026",
+        "from_date": "2026-12-08",
+        "to_date": "2026-12-08"
       }
     ],
     "sort_column": "account",
