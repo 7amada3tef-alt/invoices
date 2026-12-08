@@ -9975,9 +9975,9 @@
         "created_by_name":"Rahaf"
     },
     {
-        "journal_id":"5975823000003743010",
+        "journal_id":"5975823000005770028",
         "journal_date":"2026-04-27",
-        "entry_number":"Payroll-6",
+        "entry_number":"Payroll-14",
         "reference_number":"",
         "currency_id":"5975823000000091149",
         "status":"published",
@@ -9989,9 +9989,9 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-04-26T06:12:32+0300",
-        "created_by_id":"5975823000000668058",
-        "created_by_name":"Ibrahim Alhawsawi"
+        "last_modified_time":"2026-12-08T15:54:58+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000003751002",
@@ -10469,9 +10469,9 @@
         "created_by_name":"Rahaf"
     },
     {
-        "journal_id":"5975823000003908010",
+        "journal_id":"5975823000005770106",
         "journal_date":"2026-05-27",
-        "entry_number":"Payroll-7",
+        "entry_number":"Payroll-15",
         "reference_number":"",
         "currency_id":"5975823000000091149",
         "status":"published",
@@ -10483,9 +10483,9 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-05-20T01:18:41+0300",
-        "created_by_id":"5975823000000668058",
-        "created_by_name":"Ibrahim Alhawsawi"
+        "last_modified_time":"2026-12-08T15:55:43+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000003954001",
@@ -10887,25 +10887,6 @@
         "created_by_name":"Rahaf"
     },
     {
-        "journal_id":"5975823000004127021",
-        "journal_date":"2026-06-25",
-        "entry_number":"Payroll-8",
-        "reference_number":"",
-        "currency_id":"5975823000000091149",
-        "status":"published",
-        "notes":"Regular Payroll Journal for Pay Period (01 Jun 2026 - 30 Jun 2026)",
-        "journal_type":"both",
-        "entity_type":"payroll_journal",
-        "total":254757.24,
-        "bcy_total":254757.24,
-        "tags":[
-
-        ],
-        "last_modified_time":"2026-06-28T08:53:08+0300",
-        "created_by_id":"5975823000000658095",
-        "created_by_name":"Ahmed Alkhanbashi"
-    },
-    {
         "journal_id":"5975823000004165016",
         "journal_date":"2026-06-25",
         "entry_number":"JE -000578",
@@ -10999,6 +10980,25 @@
         "last_modified_time":"2026-07-02T10:37:30+0300",
         "created_by_id":"5975823000001659118",
         "created_by_name":"Rahaf"
+    },
+    {
+        "journal_id":"5975823000005770185",
+        "journal_date":"2026-06-25",
+        "entry_number":"Payroll-16",
+        "reference_number":"",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Regular Payroll Journal for Pay Period (01 Jun 2026 - 30 Jun 2026)",
+        "journal_type":"both",
+        "entity_type":"payroll_journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-08T15:56:17+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000004137002",
@@ -11514,9 +11514,9 @@
         "created_by_name":"Rahaf"
     },
     {
-        "journal_id":"5975823000004296021",
+        "journal_id":"5975823000005770262",
         "journal_date":"2026-07-27",
-        "entry_number":"Payroll-9",
+        "entry_number":"Payroll-17",
         "reference_number":"",
         "currency_id":"5975823000000091149",
         "status":"published",
@@ -11528,9 +11528,9 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-07-26T14:05:44+0300",
-        "created_by_id":"5975823000000658095",
-        "created_by_name":"Ahmed Alkhanbashi"
+        "last_modified_time":"2026-12-08T15:56:40+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000004313001",
@@ -12103,9 +12103,9 @@
         "created_by_name":"Kareem Maged"
     },
     {
-        "journal_id":"5975823000004554021",
+        "journal_id":"5975823000005770339",
         "journal_date":"2026-08-27",
-        "entry_number":"Payroll-10",
+        "entry_number":"Payroll-18",
         "reference_number":"",
         "currency_id":"5975823000000091149",
         "status":"published",
@@ -12117,9 +12117,9 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-08-26T10:59:32+0300",
-        "created_by_id":"5975823000000658095",
-        "created_by_name":"Ahmed Alkhanbashi"
+        "last_modified_time":"2026-12-08T15:57:05+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000004577001",
@@ -12521,9 +12521,9 @@
         "created_by_name":"Kareem Maged"
     },
     {
-        "journal_id":"5975823000004856031",
+        "journal_id":"5975823000005770416",
         "journal_date":"2026-09-27",
-        "entry_number":"Payroll-11",
+        "entry_number":"Payroll-19",
         "reference_number":"",
         "currency_id":"5975823000000091149",
         "status":"published",
@@ -12535,9 +12535,9 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-09-29T17:03:57+0300",
-        "created_by_id":"5975823000000658095",
-        "created_by_name":"Ahmed Alkhanbashi"
+        "last_modified_time":"2026-12-08T15:57:23+0300",
+        "created_by_id":"5975823000000105007",
+        "created_by_name":"Mohammed Azhar"
     },
     {
         "journal_id":"5975823000004847001",
