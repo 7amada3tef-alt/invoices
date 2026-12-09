@@ -3502,8 +3502,8 @@
         "account_name":"Consultants fees - 520101 - اتعاب مستشارين",
         "account_code":"520101",
         "description":"1. Payment Type - Cooperator  with Contract\n2. Cost Center  - 8026040 - مهارات المستقبل\n3. Masar AWG - مسار استشارات - محمد عبدالوهاب\n4. Date - 29-Oct-2026\n5. Cooperator ID - 1135628707 - بيان عبدالفتاح انديجاني - ASR -1296",
-        "bcy_rate":7000.0,
-        "rate":7000.0,
+        "bcy_rate":3500.0,
+        "rate":3500.0,
         "sales_rate":"",
         "pricebook_id":"",
         "header_id":"",
@@ -3550,7 +3550,7 @@
         "line_item_taxes":[
 
         ],
-        "item_total":7000.0,
+        "item_total":3500.0,
         "item_order":1,
         "unit":"",
         "product_type":"service",
@@ -5686,8 +5686,8 @@
         "account_name":"Consultants fees - 520101 - اتعاب مستشارين",
         "account_code":"520101",
         "description":"1. Payment Type - Cooperator  with Contract\n2. Cost Center  - 8026040 - مهارات المستقبل\n3. Masar AWG - مسار استشارات - محمد عبدالوهاب\n4. Date - 06-Oct-2026\n5. Cooperator ID - 1135628707 - بيان عبدالفتاح انديجاني - ASR -1296",
-        "bcy_rate":10500.0,
-        "rate":10500.0,
+        "bcy_rate":3500.0,
+        "rate":3500.0,
         "sales_rate":"",
         "pricebook_id":"",
         "header_id":"",
@@ -5734,7 +5734,7 @@
         "line_item_taxes":[
 
         ],
-        "item_total":10500.0,
+        "item_total":3500.0,
         "item_order":1,
         "unit":"",
         "product_type":"service",

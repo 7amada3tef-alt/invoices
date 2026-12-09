@@ -10293,7 +10293,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-07-14T14:19:38+0300",
+        "last_modified_time":"2026-12-09T14:52:44+0300",
         "created_by_id":"5975823000001659118",
         "created_by_name":"Rahaf"
     },
@@ -10315,6 +10315,25 @@
         "last_modified_time":"2026-08-11T10:16:26+0300",
         "created_by_id":"5975823000001659118",
         "created_by_name":"Rahaf"
+    },
+    {
+        "journal_id":"5975823000005772018",
+        "journal_date":"2026-04-30",
+        "entry_number":"REV - JE -532",
+        "reference_number":"ساعات عمل - ابريل 2026   ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Reverse entry of JE -000532",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":273479.69,
+        "bcy_total":273479.69,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-09T14:52:44+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
     },
     {
         "journal_id":"5975823000003873045",
@@ -10711,7 +10730,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-07-14T14:20:00+0300",
+        "last_modified_time":"2026-12-09T14:54:58+0300",
         "created_by_id":"5975823000001659118",
         "created_by_name":"Rahaf"
     },
@@ -10733,6 +10752,25 @@
         "last_modified_time":"2026-08-11T10:16:34+0300",
         "created_by_id":"5975823000001659118",
         "created_by_name":"Rahaf"
+    },
+    {
+        "journal_id":"5975823000005772202",
+        "journal_date":"2026-05-31",
+        "entry_number":"REV - JE -555",
+        "reference_number":"ساعات عمل - مايو 2026    ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Reverse entry of JE -000555",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":273479.69,
+        "bcy_total":273479.69,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-09T14:54:59+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
     },
     {
         "journal_id":"5975823000004017096",
@@ -12426,6 +12464,44 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005772392",
+        "journal_date":"2026-09-08",
+        "entry_number":"JE -000736",
+        "reference_number":"عمل قيد عكسي في مخالصة بشايرعجمياضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"عمل قيد عكسي في مخالصة بشايرعجمياضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":933.33,
+        "bcy_total":933.33,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-09T16:02:41+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005772416",
+        "journal_date":"2026-09-08",
+        "entry_number":"JE -000737",
+        "reference_number":"عمل قيد عكسي في مخالصة سعود غازي اضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"عمل قيد عكسي في مخالصة سعود غازي اضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":26373.8,
+        "bcy_total":26373.8,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-09T16:05:58+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
         "journal_id":"5975823000004835487",
         "journal_date":"2026-09-10",
         "entry_number":"JE -000649",
@@ -13409,7 +13485,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-11-29T12:18:57+0300",
+        "last_modified_time":"2026-12-09T16:23:18+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
