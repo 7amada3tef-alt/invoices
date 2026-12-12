@@ -12421,7 +12421,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-09-28T09:35:39+0300",
+        "last_modified_time":"2026-12-11T22:47:00+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
@@ -12440,7 +12440,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-09-28T10:01:32+0300",
+        "last_modified_time":"2026-12-11T22:48:39+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
@@ -12467,10 +12467,10 @@
         "journal_id":"5975823000005772392",
         "journal_date":"2026-09-08",
         "entry_number":"JE -000736",
-        "reference_number":"عمل قيد عكسي في مخالصة بشايرعجمياضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "reference_number":"مكرر",
         "currency_id":"5975823000000091149",
         "status":"published",
-        "notes":"عمل قيد عكسي في مخالصة بشايرعجمياضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "notes":"مكرر",
         "journal_type":"both",
         "entity_type":"journal",
         "total":933.33,
@@ -12478,7 +12478,7 @@
         "tags":[
 
         ],
-        "last_modified_time":"2026-12-10T10:15:14+0300",
+        "last_modified_time":"2026-12-11T22:49:10+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
@@ -12486,18 +12486,18 @@
         "journal_id":"5975823000005772416",
         "journal_date":"2026-09-08",
         "entry_number":"JE -000737",
-        "reference_number":"عمل قيد عكسي في مخالصة سعود غازي اضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "reference_number":"مكرر",
         "currency_id":"5975823000000091149",
         "status":"published",
-        "notes":"عمل قيد عكسي في مخالصة سعود غازي اضافة علي مصاريف مكافات علي ان يتم مراجعهتها لاحقا ",
+        "notes":"مكرر",
         "journal_type":"both",
         "entity_type":"journal",
-        "total":26373.8,
-        "bcy_total":26373.8,
+        "total":0.01,
+        "bcy_total":0.01,
         "tags":[
 
         ],
-        "last_modified_time":"2026-12-10T10:15:34+0300",
+        "last_modified_time":"2026-12-11T22:50:06+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     },
