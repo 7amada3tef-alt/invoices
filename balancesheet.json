@@ -857,12 +857,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-14",
-    "to_date": "2026-12-14",
+    "as_of_date": "2026-12-15",
+    "to_date": "2026-12-15",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "14 Dec 2026 03:29 AM",
+    "last_accessed_time_formatted": "15 Dec 2026 09:07 AM",
     "select_columns": [
       {
         "field": "name",
@@ -891,9 +891,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "14 Dec 2026",
-        "from_date": "2026-12-14",
-        "to_date": "2026-12-14"
+        "date_range_label": "15 Dec 2026",
+        "from_date": "2026-12-15",
+        "to_date": "2026-12-15"
       }
     ],
     "sort_column": "account",
