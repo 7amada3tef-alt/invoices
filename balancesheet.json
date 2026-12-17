@@ -3,12 +3,12 @@
   "message": "success",
   "balance_sheet": [
     {
-      "total": 6445193.37,
+      "total": 6604943.37,
       "total_label": "TOTAL ASSETS",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 6207452.91,
+          "total": 6367202.91,
           "total_label": "Total Current Assets",
           "previous_values": [],
           "account_transactions": [
@@ -100,12 +100,12 @@
               "previous_total": []
             },
             {
-              "total": 99471.8,
+              "total": 134471.8,
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 81142.77,
+                  "total": 136142.77,
                   "account_id": "5975823000000101921",
                   "depth": 0,
                   "previous_values": [],
@@ -144,7 +144,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 18011.01,
+                  "total": -1988.99,
                   "account_id": "5975823000000101941",
                   "depth": 0,
                   "previous_values": [],
@@ -161,12 +161,12 @@
               "previous_total": []
             },
             {
-              "total": 604999.45,
+              "total": 788999.45,
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 604999.45,
+                  "total": 788999.45,
                   "account_id": "5975823000000000364",
                   "depth": 0,
                   "previous_values": [],
@@ -184,12 +184,12 @@
               "previous_total": []
             },
             {
-              "total": 5395552.17,
+              "total": 5336302.17,
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 2028384.94,
+                  "total": 1993384.94,
                   "account_id": "5975823000000100097",
                   "depth": 0,
                   "previous_values": [],
@@ -306,7 +306,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 227353.07,
+                  "total": 203103.07,
                   "account_id": "5975823000000091011",
                   "depth": 0,
                   "previous_values": [],
@@ -656,23 +656,23 @@
       "previous_total": []
     },
     {
-      "total": 6445193.37,
+      "total": 6604943.37,
       "total_label": "TOTAL LIABILITIES & EQUITIES",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 1350365.76,
+          "total": 1350615.76,
           "total_label": "Total Liabilities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": 1175922.75,
+              "total": 1176172.75,
               "total_label": "Total Current Liabilities",
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 285738.69,
+                  "total": 261988.69,
                   "account_id": "5975823000000000373",
                   "depth": 0,
                   "previous_values": [],
@@ -725,7 +725,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 222513.76,
+                  "total": 246513.76,
                   "account_id": "5975823000000091049",
                   "depth": 0,
                   "previous_values": [],
@@ -792,12 +792,12 @@
           "previous_total": []
         },
         {
-          "total": 5094827.61,
+          "total": 5254327.61,
           "total_label": "Total Equities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": -304297.7,
+              "total": -144797.7,
               "account_id": "",
               "previous_values": [],
               "name": "Current Year Earnings",
@@ -857,12 +857,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-16",
-    "to_date": "2026-12-16",
+    "as_of_date": "2026-12-17",
+    "to_date": "2026-12-17",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "16 Dec 2026 10:21 PM",
+    "last_accessed_time_formatted": "17 Dec 2026 06:36 PM",
     "select_columns": [
       {
         "field": "name",
@@ -891,9 +891,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "16 Dec 2026",
-        "from_date": "2026-12-16",
-        "to_date": "2026-12-16"
+        "date_range_label": "17 Dec 2026",
+        "from_date": "2026-12-17",
+        "to_date": "2026-12-17"
       }
     ],
     "sort_column": "account",

@@ -144330,24 +144330,24 @@
         "journal_id":"5975823000005754001"
     },
     {
-        "line_id":"5975823000005840181",
-        "account_id":"5975823000000102789",
+        "line_id":"5975823000005865040",
+        "account_id":"5975823000000101921",
         "customer_id":"",
         "item_order":1,
         "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
             "is_active":true,
             "isDisabledAccount":false,
             "disable_tax":false,
@@ -144358,8 +144358,8 @@
 
             ]
         },
-        "description":"",
-        "debit_or_credit":"credit",
+        "description":"تعزيز الحساب الرئيسي من حساب بنك الراجحي ",
+        "debit_or_credit":"debit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
         "tax_authority_id":"",
@@ -144370,18 +144370,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":3481.55,
-        "bcy_amount":3481.55,
+        "amount":20000.0,
+        "bcy_amount":20000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -144389,27 +144383,27 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865034"
     },
     {
-        "line_id":"5975823000005840182",
-        "account_id":"5975823000000102789",
+        "line_id":"5975823000005865041",
+        "account_id":"5975823000000101941",
         "customer_id":"",
         "item_order":2,
         "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
+        "account_name":"Bank Al-Rajihi - 120207 - حساب مصرف الراجحي",
+        "account_code":"120207",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
+            "id":"5975823000000101941",
+            "account_id":"5975823000000101941",
+            "text":"Bank Al-Rajihi - 120207 - حساب مصرف الراجحي",
+            "account_name":"Bank Al-Rajihi - 120207 - حساب مصرف الراجحي",
+            "account_code":"120207",
+            "account_label":"[ 120207 ] Bank Al-Rajihi - 120207 - حساب مصرف الراجحي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
             "is_active":true,
             "isDisabledAccount":false,
             "disable_tax":false,
@@ -144420,7 +144414,7 @@
 
             ]
         },
-        "description":"",
+        "description":"تعزيز الحساب الرئيسي من حساب بنك الراجحي ",
         "debit_or_credit":"credit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
@@ -144432,18 +144426,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":17483.84,
-        "bcy_amount":17483.84,
+        "amount":20000.0,
+        "bcy_amount":20000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -144451,27 +144439,27 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865034"
     },
     {
-        "line_id":"5975823000005840183",
-        "account_id":"5975823000000102789",
+        "line_id":"5975823000005865056",
+        "account_id":"5975823000000101921",
         "customer_id":"",
-        "item_order":3,
+        "item_order":1,
         "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
             "is_active":true,
             "isDisabledAccount":false,
             "disable_tax":false,
@@ -144482,255 +144470,7 @@
 
             ]
         },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":475.0,
-        "bcy_amount":475.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840184",
-        "account_id":"5975823000000102789",
-        "customer_id":"",
-        "item_order":4,
-        "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":3185.22,
-        "bcy_amount":3185.22,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840185",
-        "account_id":"5975823000000102789",
-        "customer_id":"",
-        "item_order":5,
-        "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":148.15,
-        "bcy_amount":148.15,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840186",
-        "account_id":"5975823000000102789",
-        "customer_id":"",
-        "item_order":6,
-        "customer_name":"",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102789",
-            "account_id":"5975823000000102789",
-            "text":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_code":"220203",
-            "account_label":"[ 220203 ] Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":333.32,
-        "bcy_amount":333.32,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840187",
-        "account_id":"5975823000004729055",
-        "customer_id":"",
-        "item_order":7,
-        "customer_name":"",
-        "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-        "account_code":"510111",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729055",
-            "account_id":"5975823000004729055",
-            "text":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_code":"510111",
-            "account_label":"[ 510111 ] Basic Salary - 510111 - الراتب الأساسي",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
         "debit_or_credit":"debit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
@@ -144742,18 +144482,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":31519.41,
-        "bcy_amount":31519.41,
+        "amount":15000.0,
+        "bcy_amount":15000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -144761,1078 +144495,24 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865050"
     },
     {
-        "line_id":"5975823000005840188",
-        "account_id":"5975823000004729055",
+        "line_id":"5975823000005865057",
+        "account_id":"5975823000000100097",
         "customer_id":"",
-        "item_order":8,
+        "item_order":2,
         "customer_name":"",
-        "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-        "account_code":"510111",
+        "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+        "account_code":"121211",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000004729055",
-            "account_id":"5975823000004729055",
-            "text":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_code":"510111",
-            "account_label":"[ 510111 ] Basic Salary - 510111 - الراتب الأساسي",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":19000.0,
-        "bcy_amount":19000.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840189",
-        "account_id":"5975823000004729055",
-        "customer_id":"",
-        "item_order":9,
-        "customer_name":"",
-        "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-        "account_code":"510111",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729055",
-            "account_id":"5975823000004729055",
-            "text":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_code":"510111",
-            "account_label":"[ 510111 ] Basic Salary - 510111 - الراتب الأساسي",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":11852.0,
-        "bcy_amount":11852.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840190",
-        "account_id":"5975823000004729055",
-        "customer_id":"",
-        "item_order":10,
-        "customer_name":"",
-        "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-        "account_code":"510111",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729055",
-            "account_id":"5975823000004729055",
-            "text":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_code":"510111",
-            "account_label":"[ 510111 ] Basic Salary - 510111 - الراتب الأساسي",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":5925.93,
-        "bcy_amount":5925.93,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840191",
-        "account_id":"5975823000004729055",
-        "customer_id":"",
-        "item_order":11,
-        "customer_name":"",
-        "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-        "account_code":"510111",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729055",
-            "account_id":"5975823000004729055",
-            "text":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 510111 - الراتب الأساسي",
-            "account_code":"510111",
-            "account_label":"[ 510111 ] Basic Salary - 510111 - الراتب الأساسي",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":13333.0,
-        "bcy_amount":13333.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840192",
-        "account_id":"5975823000004729067",
-        "customer_id":"",
-        "item_order":12,
-        "customer_name":"",
-        "account_name":"Other Allowances - 510114 - بدلات اخرى",
-        "account_code":"510114",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729067",
-            "account_id":"5975823000004729067",
-            "text":"Other Allowances - 510114 - بدلات اخرى",
-            "account_name":"Other Allowances - 510114 - بدلات اخرى",
-            "account_code":"510114",
-            "account_label":"[ 510114 ] Other Allowances - 510114 - بدلات اخرى",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":40740.74,
-        "bcy_amount":40740.74,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840193",
-        "account_id":"5975823000004729067",
-        "customer_id":"",
-        "item_order":13,
-        "customer_name":"",
-        "account_name":"Other Allowances - 510114 - بدلات اخرى",
-        "account_code":"510114",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729067",
-            "account_id":"5975823000004729067",
-            "text":"Other Allowances - 510114 - بدلات اخرى",
-            "account_name":"Other Allowances - 510114 - بدلات اخرى",
-            "account_code":"510114",
-            "account_label":"[ 510114 ] Other Allowances - 510114 - بدلات اخرى",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1250.0,
-        "bcy_amount":1250.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840194",
-        "account_id":"5975823000004729059",
-        "customer_id":"",
-        "item_order":14,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 510112 - بدل السكن",
-        "account_code":"510112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729059",
-            "account_id":"5975823000004729059",
-            "text":"Housing Allowance - 510112 - بدل السكن",
-            "account_name":"Housing Allowance - 510112 - بدل السكن",
-            "account_code":"510112",
-            "account_label":"[ 510112 ] Housing Allowance - 510112 - بدل السكن",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":7129.85,
-        "bcy_amount":7129.85,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840195",
-        "account_id":"5975823000004729059",
-        "customer_id":"",
-        "item_order":15,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 510112 - بدل السكن",
-        "account_code":"510112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729059",
-            "account_id":"5975823000004729059",
-            "text":"Housing Allowance - 510112 - بدل السكن",
-            "account_name":"Housing Allowance - 510112 - بدل السكن",
-            "account_code":"510112",
-            "account_label":"[ 510112 ] Housing Allowance - 510112 - بدل السكن",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":4750.0,
-        "bcy_amount":4750.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840196",
-        "account_id":"5975823000004729059",
-        "customer_id":"",
-        "item_order":16,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 510112 - بدل السكن",
-        "account_code":"510112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729059",
-            "account_id":"5975823000004729059",
-            "text":"Housing Allowance - 510112 - بدل السكن",
-            "account_name":"Housing Allowance - 510112 - بدل السكن",
-            "account_code":"510112",
-            "account_label":"[ 510112 ] Housing Allowance - 510112 - بدل السكن",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":2963.0,
-        "bcy_amount":2963.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840197",
-        "account_id":"5975823000004729059",
-        "customer_id":"",
-        "item_order":17,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 510112 - بدل السكن",
-        "account_code":"510112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729059",
-            "account_id":"5975823000004729059",
-            "text":"Housing Allowance - 510112 - بدل السكن",
-            "account_name":"Housing Allowance - 510112 - بدل السكن",
-            "account_code":"510112",
-            "account_label":"[ 510112 ] Housing Allowance - 510112 - بدل السكن",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1481.48,
-        "bcy_amount":1481.48,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840198",
-        "account_id":"5975823000004729059",
-        "customer_id":"",
-        "item_order":18,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 510112 - بدل السكن",
-        "account_code":"510112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729059",
-            "account_id":"5975823000004729059",
-            "text":"Housing Allowance - 510112 - بدل السكن",
-            "account_name":"Housing Allowance - 510112 - بدل السكن",
-            "account_code":"510112",
-            "account_label":"[ 510112 ] Housing Allowance - 510112 - بدل السكن",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":3333.0,
-        "bcy_amount":3333.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840199",
-        "account_id":"5975823000004729063",
-        "customer_id":"",
-        "item_order":19,
-        "customer_name":"",
-        "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-        "account_code":"510113",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729063",
-            "account_id":"5975823000004729063",
-            "text":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_code":"510113",
-            "account_label":"[ 510113 ] Transportation Allowance - 510113 - بدل المواصلات",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1711.0,
-        "bcy_amount":1711.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840200",
-        "account_id":"5975823000004729063",
-        "customer_id":"",
-        "item_order":20,
-        "customer_name":"",
-        "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-        "account_code":"510113",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729063",
-            "account_id":"5975823000004729063",
-            "text":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_code":"510113",
-            "account_label":"[ 510113 ] Transportation Allowance - 510113 - بدل المواصلات",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1185.0,
-        "bcy_amount":1185.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840201",
-        "account_id":"5975823000004729063",
-        "customer_id":"",
-        "item_order":21,
-        "customer_name":"",
-        "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-        "account_code":"510113",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729063",
-            "account_id":"5975823000004729063",
-            "text":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_code":"510113",
-            "account_label":"[ 510113 ] Transportation Allowance - 510113 - بدل المواصلات",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":592.59,
-        "bcy_amount":592.59,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840202",
-        "account_id":"5975823000004729063",
-        "customer_id":"",
-        "item_order":22,
-        "customer_name":"",
-        "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-        "account_code":"510113",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729063",
-            "account_id":"5975823000004729063",
-            "text":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_name":"Transportation Allowance - 510113 - بدل المواصلات",
-            "account_code":"510113",
-            "account_label":"[ 510113 ] Transportation Allowance - 510113 - بدل المواصلات",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1334.0,
-        "bcy_amount":1334.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840203",
-        "account_id":"5975823000004729087",
-        "customer_id":"",
-        "item_order":23,
-        "customer_name":"",
-        "account_name":"Basic Salary - 710111 - الراتب الأساسي",
-        "account_code":"710111",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729087",
-            "account_id":"5975823000004729087",
-            "text":"Basic Salary - 710111 - الراتب الأساسي",
-            "account_name":"Basic Salary - 710111 - الراتب الأساسي",
-            "account_code":"710111",
-            "account_label":"[ 710111 ] Basic Salary - 710111 - الراتب الأساسي",
-            "account_type":"expense",
-            "account_type_formatted":"Expense",
-            "account_specific_type_formatted":"Expense",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":81852.0,
-        "bcy_amount":81852.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840204",
-        "account_id":"5975823000004729099",
-        "customer_id":"",
-        "item_order":24,
-        "customer_name":"",
-        "account_name":"Other Allowances - 710114 - بدلات اخرى",
-        "account_code":"710114",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729099",
-            "account_id":"5975823000004729099",
-            "text":"Other Allowances - 710114 - بدلات اخرى",
-            "account_name":"Other Allowances - 710114 - بدلات اخرى",
-            "account_code":"710114",
-            "account_label":"[ 710114 ] Other Allowances - 710114 - بدلات اخرى",
-            "account_type":"expense",
-            "account_type_formatted":"Expense",
-            "account_specific_type_formatted":"Expense",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":2900.0,
-        "bcy_amount":2900.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840205",
-        "account_id":"5975823000001427081",
-        "customer_id":"",
-        "item_order":25,
-        "customer_name":"",
-        "account_name":"Zoho Payroll - Loan Account",
-        "account_code":"120401",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000001427081",
-            "account_id":"5975823000001427081",
-            "text":"Zoho Payroll - Loan Account",
-            "account_name":"Zoho Payroll - Loan Account",
-            "account_code":"120401",
-            "account_label":"[ 120401 ] Zoho Payroll - Loan Account",
+            "id":"5975823000000100097",
+            "account_id":"5975823000000100097",
+            "text":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_code":"121211",
+            "account_label":"[ 121211 ] Aathar holding company - شركة اثار الخير القابضة",
             "account_type":"other_current_asset",
             "account_type_formatted":"Other Current Asset",
             "account_specific_type_formatted":"Other Current Asset",
@@ -145846,7 +144526,7 @@
 
             ]
         },
-        "description":"",
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
         "debit_or_credit":"credit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
@@ -145858,18 +144538,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":4166.63,
-        "bcy_amount":4166.63,
+        "amount":15000.0,
+        "bcy_amount":15000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -145877,24 +144551,80 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865050"
     },
     {
-        "line_id":"5975823000005840206",
-        "account_id":"5975823000001427081",
+        "line_id":"5975823000005865024",
+        "account_id":"5975823000000101921",
         "customer_id":"",
-        "item_order":26,
+        "item_order":1,
         "customer_name":"",
-        "account_name":"Zoho Payroll - Loan Account",
-        "account_code":"120401",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000001427081",
-            "account_id":"5975823000001427081",
-            "text":"Zoho Payroll - Loan Account",
-            "account_name":"Zoho Payroll - Loan Account",
-            "account_code":"120401",
-            "account_label":"[ 120401 ] Zoho Payroll - Loan Account",
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":15000.0,
+        "bcy_amount":15000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005865018"
+    },
+    {
+        "line_id":"5975823000005865025",
+        "account_id":"5975823000000100097",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+        "account_code":"121211",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000100097",
+            "account_id":"5975823000000100097",
+            "text":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_code":"121211",
+            "account_label":"[ 121211 ] Aathar holding company - شركة اثار الخير القابضة",
             "account_type":"other_current_asset",
             "account_type_formatted":"Other Current Asset",
             "account_specific_type_formatted":"Other Current Asset",
@@ -145908,7 +144638,7 @@
 
             ]
         },
-        "description":"",
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
         "debit_or_credit":"credit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
@@ -145920,18 +144650,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":2100.0,
-        "bcy_amount":2100.0,
+        "amount":15000.0,
+        "bcy_amount":15000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -145939,24 +144663,80 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865018"
     },
     {
-        "line_id":"5975823000005840207",
-        "account_id":"5975823000001427081",
+        "line_id":"5975823000005865008",
+        "account_id":"5975823000000101921",
         "customer_id":"",
-        "item_order":27,
+        "item_order":1,
         "customer_name":"",
-        "account_name":"Zoho Payroll - Loan Account",
-        "account_code":"120401",
+        "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+        "account_code":"120201",
         "disable_tax":false,
         "selected_account":{
-            "id":"5975823000001427081",
-            "account_id":"5975823000001427081",
-            "text":"Zoho Payroll - Loan Account",
-            "account_name":"Zoho Payroll - Loan Account",
-            "account_code":"120401",
-            "account_label":"[ 120401 ] Zoho Payroll - Loan Account",
+            "id":"5975823000000101921",
+            "account_id":"5975823000000101921",
+            "text":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_name":"Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_code":"120201",
+            "account_label":"[ 120201 ] Al Jazera Main - 120201 - حساب بنك الجزيرة الرئيسي",
+            "account_type":"bank",
+            "account_type_formatted":"Bank",
+            "account_specific_type_formatted":"Bank",
+            "is_active":true,
+            "isDisabledAccount":false,
+            "disable_tax":false,
+            "is_tax_account":false,
+            "is_direct_tds_account":false,
+            "vat_account_type":"",
+            "associated_branch_ids":[
+
+            ]
+        },
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
+        "debit_or_credit":"debit",
+        "tax_exemption_id":"",
+        "tax_exemption_type":"",
+        "tax_authority_id":"",
+        "tax_id":"",
+        "tax_name":"",
+        "tax_type":"tax",
+        "tax_percentage":"",
+        "line_item_taxes":[
+
+        ],
+        "amount":5000.0,
+        "bcy_amount":5000.0,
+        "project_name":"",
+        "project_id":"",
+        "tags":[
+
+        ],
+        "item_custom_fields":[
+
+        ],
+        "custom_field_hash":{
+
+        },
+        "journal_id":"5975823000005865002"
+    },
+    {
+        "line_id":"5975823000005865009",
+        "account_id":"5975823000000100097",
+        "customer_id":"",
+        "item_order":2,
+        "customer_name":"",
+        "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+        "account_code":"121211",
+        "disable_tax":false,
+        "selected_account":{
+            "id":"5975823000000100097",
+            "account_id":"5975823000000100097",
+            "text":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_name":"Aathar holding company - شركة اثار الخير القابضة",
+            "account_code":"121211",
+            "account_label":"[ 121211 ] Aathar holding company - شركة اثار الخير القابضة",
             "account_type":"other_current_asset",
             "account_type_formatted":"Other Current Asset",
             "account_specific_type_formatted":"Other Current Asset",
@@ -145970,7 +144750,7 @@
 
             ]
         },
-        "description":"",
+        "description":"تعزيز من اثار الخير القابضة الي تكامل ",
         "debit_or_credit":"credit",
         "tax_exemption_id":"",
         "tax_exemption_type":"",
@@ -145982,18 +144762,12 @@
         "line_item_taxes":[
 
         ],
-        "amount":2300.0,
-        "bcy_amount":2300.0,
+        "amount":5000.0,
+        "bcy_amount":5000.0,
         "project_name":"",
         "project_id":"",
         "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
+
         ],
         "item_custom_fields":[
 
@@ -146001,874 +144775,6 @@
         "custom_field_hash":{
 
         },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840208",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":28,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":79746.72,
-        "bcy_amount":79746.72,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840209",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":29,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":98514.59,
-        "bcy_amount":98514.59,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840210",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":30,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":22900.0,
-        "bcy_amount":22900.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840211",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":31,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":14555.54,
-        "bcy_amount":14555.54,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840212",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":32,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":5700.0,
-        "bcy_amount":5700.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840213",
-        "account_id":"5975823000000102807",
-        "customer_id":"",
-        "item_order":33,
-        "customer_name":"",
-        "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-        "account_code":"220206",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000102807",
-            "account_id":"5975823000000102807",
-            "text":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_name":"Accrued payroll - 220206 - رواتب مستحقة",
-            "account_code":"220206",
-            "account_label":"[ 220206 ] Accrued payroll - 220206 - رواتب مستحقة",
-            "account_type":"other_current_liability",
-            "account_type_formatted":"Other Current Liability",
-            "account_specific_type_formatted":"Other Current Liability",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"credit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":18000.0,
-        "bcy_amount":18000.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840214",
-        "account_id":"5975823000004729091",
-        "customer_id":"",
-        "item_order":34,
-        "customer_name":"",
-        "account_name":"Housing Allowance - 710112 - بدل السكن",
-        "account_code":"710112",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729091",
-            "account_id":"5975823000004729091",
-            "text":"Housing Allowance - 710112 - بدل السكن",
-            "account_name":"Housing Allowance - 710112 - بدل السكن",
-            "account_code":"710112",
-            "account_label":"[ 710112 ] Housing Allowance - 710112 - بدل السكن",
-            "account_type":"expense",
-            "account_type_formatted":"Expense",
-            "account_specific_type_formatted":"Expense",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":20462.0,
-        "bcy_amount":20462.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840215",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":35,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":2127.27,
-        "bcy_amount":2127.27,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166109",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - محمد عبدالوهاب"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840216",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":36,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":9765.06,
-        "bcy_amount":9765.06,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840217",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":37,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":475.0,
-        "bcy_amount":475.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166119",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مكتب ادارة المشاريع"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840218",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":38,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":1740.76,
-        "bcy_amount":1740.76,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166106",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار استشارات - يوسف بخيت"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840219",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":39,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":148.15,
-        "bcy_amount":148.15,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166110",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"مسار الفعاليات و التنفيذ"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840220",
-        "account_id":"5975823000000100511",
-        "customer_id":"",
-        "item_order":40,
-        "customer_name":"",
-        "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-        "account_code":"510103",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000000100511",
-            "account_id":"5975823000000100511",
-            "text":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_name":"GOSI - 510103 - التأمينات الاجتماعية",
-            "account_code":"510103",
-            "account_label":"[ 510103 ] GOSI - 510103 - التأمينات الاجتماعية",
-            "account_type":"cost_of_goods_sold",
-            "account_type_formatted":"Cost Of Goods Sold",
-            "account_specific_type_formatted":"Cost Of Goods Sold",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":333.32,
-        "bcy_amount":333.32,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166120",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"الادارة المالية"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
-    },
-    {
-        "line_id":"5975823000005840221",
-        "account_id":"5975823000004729095",
-        "customer_id":"",
-        "item_order":41,
-        "customer_name":"",
-        "account_name":"Transportation Allowance - 710113 - بدل المواصلات",
-        "account_code":"710113",
-        "disable_tax":false,
-        "selected_account":{
-            "id":"5975823000004729095",
-            "account_id":"5975823000004729095",
-            "text":"Transportation Allowance - 710113 - بدل المواصلات",
-            "account_name":"Transportation Allowance - 710113 - بدل المواصلات",
-            "account_code":"710113",
-            "account_label":"[ 710113 ] Transportation Allowance - 710113 - بدل المواصلات",
-            "account_type":"expense",
-            "account_type_formatted":"Expense",
-            "account_specific_type_formatted":"Expense",
-            "is_active":true,
-            "isDisabledAccount":false,
-            "disable_tax":false,
-            "is_tax_account":false,
-            "is_direct_tds_account":false,
-            "vat_account_type":"",
-            "associated_branch_ids":[
-
-            ]
-        },
-        "description":"",
-        "debit_or_credit":"debit",
-        "tax_exemption_id":"",
-        "tax_exemption_type":"",
-        "tax_authority_id":"",
-        "tax_id":"",
-        "tax_name":"",
-        "tax_type":"tax",
-        "tax_percentage":"",
-        "line_item_taxes":[
-
-        ],
-        "amount":5186.0,
-        "bcy_amount":5186.0,
-        "project_name":"",
-        "project_id":"",
-        "tags":[
-            {
-                "tag_option_id":"5975823000004166112",
-                "is_tag_mandatory":false,
-                "tag_name":"المسارات",
-                "tag_id":"5975823000000000335",
-                "tag_option_name":"تطوير الاعمال"
-            }
-        ],
-        "item_custom_fields":[
-
-        ],
-        "custom_field_hash":{
-
-        },
-        "journal_id":"5975823000005840138"
+        "journal_id":"5975823000005865002"
     }
 ]
