@@ -14117,6 +14117,25 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005906004",
+        "journal_date":"2026-12-14",
+        "entry_number":"JE -000742",
+        "reference_number":"سداد التأمينات الاجتماعية الخاصة بشركة تكامل شهر نوفمبر  2026م",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"سداد التأمينات الاجتماعية الخاصة بشركة تكامل شهر نوفمبر  2026م",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":25107.07,
+        "bcy_total":25107.07,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-20T09:42:37+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
         "journal_id":"5975823000005865018",
         "journal_date":"2026-12-15",
         "entry_number":"JE -000739",
@@ -14151,6 +14170,44 @@
 
         ],
         "last_modified_time":"2026-12-17T08:58:25+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005906187",
+        "journal_date":"2026-12-31",
+        "entry_number":"JE -000743",
+        "reference_number":"اغلاق رسوم مكتب العمل مدفوعة مقدما في مصروف رسوم مكتب العمل ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اغلاق رسوم مكتب العمل مدفوعة مقدما في مصروف رسوم مكتب العمل ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":11556.04,
+        "bcy_total":11556.04,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-20T10:28:44+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005906210",
+        "journal_date":"2026-12-31",
+        "entry_number":"JE -000744",
+        "reference_number":"اغلاق- رسوم إقامة مدفوعة مقدما في مصروف تجديد اقامة ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اغلاق- رسوم إقامة مدفوعة مقدما في مصروف تجديد اقامة ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":1259.91,
+        "bcy_total":1259.91,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-20T10:31:52+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     }
