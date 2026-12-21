@@ -13490,6 +13490,25 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005917004",
+        "journal_date":"2026-11-01",
+        "entry_number":"JE -000745",
+        "reference_number":"سداد مبلغ التذكرة للطلب BT - 00057 في اثار لمشروع العربة ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"سداد مبلغ التذكرة للطلب BT - 00057 في اثار لمشروع العربة من عهدة احمد فطاني ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":1269.6,
+        "bcy_total":1269.6,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-21T10:34:10+0300",
+        "created_by_id":"5975823000000118001",
+        "created_by_name":"Anas Alkhuzaei"
+    },
+    {
         "journal_id":"5975823000005725168",
         "journal_date":"2026-11-03",
         "entry_number":"JE -000723",

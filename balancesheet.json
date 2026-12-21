@@ -3,17 +3,17 @@
   "message": "success",
   "balance_sheet": [
     {
-      "total": 6486831.89,
+      "total": 6476921.89,
       "total_label": "TOTAL ASSETS",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 6249091.43,
+          "total": 6239181.43,
           "total_label": "Total Current Assets",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": 107429.49,
+              "total": 106159.89,
               "previous_values": [],
               "account_transactions": [
                 {
@@ -31,7 +31,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 15365.56,
+                  "total": 14095.96,
                   "account_id": "5975823000000100011",
                   "depth": 0,
                   "previous_values": [],
@@ -184,12 +184,12 @@
               "previous_total": []
             },
             {
-              "total": 5336302.17,
+              "total": 5327661.77,
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 1993384.94,
+                  "total": 1994654.54,
                   "account_id": "5975823000000100097",
                   "depth": 0,
                   "previous_values": [],
@@ -280,7 +280,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": -80899.61,
+                  "total": -80388.11,
                   "account_id": "5975823000000091047",
                   "depth": 0,
                   "previous_values": [],
@@ -306,7 +306,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 203103.07,
+                  "total": 192681.57,
                   "account_id": "5975823000000091011",
                   "depth": 0,
                   "previous_values": [],
@@ -656,23 +656,23 @@
       "previous_total": []
     },
     {
-      "total": 6486831.89,
+      "total": 6476921.89,
       "total_label": "TOTAL LIABILITIES & EQUITIES",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 1325508.69,
+          "total": 1329008.69,
           "total_label": "Total Liabilities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": 1151065.68,
+              "total": 1154565.68,
               "total_label": "Total Current Liabilities",
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 261988.69,
+                  "total": 265488.69,
                   "account_id": "5975823000000000373",
                   "depth": 0,
                   "previous_values": [],
@@ -792,12 +792,12 @@
           "previous_total": []
         },
         {
-          "total": 5161323.2,
+          "total": 5147913.2,
           "total_label": "Total Equities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": -237802.11,
+              "total": -251212.11,
               "account_id": "",
               "previous_values": [],
               "name": "Current Year Earnings",
@@ -857,12 +857,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-20",
-    "to_date": "2026-12-20",
+    "as_of_date": "2026-12-21",
+    "to_date": "2026-12-21",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "20 Dec 2026 06:07 PM",
+    "last_accessed_time_formatted": "21 Dec 2026 09:33 PM",
     "select_columns": [
       {
         "field": "name",
@@ -891,9 +891,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "20 Dec 2026",
-        "from_date": "2026-12-20",
-        "to_date": "2026-12-20"
+        "date_range_label": "21 Dec 2026",
+        "from_date": "2026-12-21",
+        "to_date": "2026-12-21"
       }
     ],
     "sort_column": "account",
