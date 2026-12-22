@@ -4372,15 +4372,15 @@
     },
     {
         "account_id":"5975823000000102789",
-        "account_name":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
-        "account_code":"220203",
+        "account_name":"Accrued GOSI - 240003 - مصروفات مستحقة تامينات اجتماعية",
+        "account_code":"240003",
         "account_type":"other_current_liability",
-        "description":"Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
+        "description":"Accrued GOSI - 240003 - مصروفات مستحقة تامينات اجتماعية",
         "currency_id":"5975823000000091149",
         "currency_code":"SAR",
         "show_on_dashboard":false,
         "show_on_dashboard_formatted":"No",
-        "placeholder":"",
+        "placeholder":"gl_accrued_gosi_240003",
         "is_register_supported_account":false,
         "is_user_created":true,
         "is_system_account":false,
@@ -4399,7 +4399,7 @@
         ],
         "created_time":"2025-01-27T14:59:04+0300",
         "is_standalone_account":false,
-        "last_modified_time":"2025-08-08T05:27:14+0300"
+        "last_modified_time":"2026-12-22T15:45:39+0300"
     },
     {
         "account_id":"5975823000000102801",

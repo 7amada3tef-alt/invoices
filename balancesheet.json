@@ -704,9 +704,9 @@
                   "depth": 0,
                   "previous_values": [],
                   "is_child_present": false,
-                  "name": "Accrued GOSI - 220203 - مصروفات مستحقة تامينات اجتماعية",
+                  "name": "Accrued GOSI - 240003 - مصروفات مستحقة تامينات اجتماعية",
                   "previous_total_sub_account": [],
-                  "account_code": "220203",
+                  "account_code": "240003",
                   "is_collapsed_view": false,
                   "previous_total": []
                 },
@@ -857,12 +857,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-21",
-    "to_date": "2026-12-21",
+    "as_of_date": "2026-12-22",
+    "to_date": "2026-12-22",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "21 Dec 2026 09:33 PM",
+    "last_accessed_time_formatted": "22 Dec 2026 07:29 PM",
     "select_columns": [
       {
         "field": "name",
@@ -891,9 +891,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "21 Dec 2026",
-        "from_date": "2026-12-21",
-        "to_date": "2026-12-21"
+        "date_range_label": "22 Dec 2026",
+        "from_date": "2026-12-22",
+        "to_date": "2026-12-22"
       }
     ],
     "sort_column": "account",
