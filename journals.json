@@ -14193,6 +14193,44 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005946102",
+        "journal_date":"2026-12-22",
+        "entry_number":"JE -000746",
+        "reference_number":"تحويل من اثار الخير القابضة الي تكامل الرئيسي ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"تحويل من اثار الخير القابضة الي تكامل الرئيسي ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":20000.0,
+        "bcy_total":20000.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-23T16:13:01+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005946142",
+        "journal_date":"2026-12-23",
+        "entry_number":"JE -000748",
+        "reference_number":"تحويل عهدة الي الاستاذ احمد باسماعيل ",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"تحويل عهدة الي الاستاذ احمد باسماعيل ",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":17386.25,
+        "bcy_total":17386.25,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-23T17:05:04+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
         "journal_id":"5975823000005906187",
         "journal_date":"2026-12-31",
         "entry_number":"JE -000743",
@@ -14227,6 +14265,25 @@
 
         ],
         "last_modified_time":"2026-12-20T10:31:52+0300",
+        "created_by_id":"5975823000004746001",
+        "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005946122",
+        "journal_date":"2026-12-31",
+        "entry_number":"JE -000747",
+        "reference_number":"اطفاء مصروف الايجار من 1-12-2026 الى 30-05-2026",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اطفاء مصروف الايجار من 1-12-2026 الى 30-05-2026",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":10867.0,
+        "bcy_total":10867.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-23T16:34:22+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
     }

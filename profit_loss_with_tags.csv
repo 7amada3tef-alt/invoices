@@ -739,9 +739,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Emplyee transportation - 520401 - مواصلات موظفين,520401,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,Emplyee transportation - 520401 - مواصلات موظفين,520401,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,Emplyee transportation - 520401 - مواصلات موظفين,520401,0.0
-Overall,Overall,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,86661.6
+Overall,Overall,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,104047.85
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,17386.25
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Cost of Goods Sold,Empoyees bonus - 530203 - مكافاة موظفين,530203,0.0
@@ -2293,7 +2293,7 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,rent - 530101 - ايجارات,530101,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,rent - 530101 - ايجارات,530101,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,rent - 530101 - ايجارات,530101,0.0
-Overall,Overall,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,7935.0
+Overall,Overall,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,56535.0
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
@@ -2327,7 +2327,7 @@ Cost Center,8026040 - مهارات المستقبل,Cost of Goods Sold,Rental of
 Cost Center,8026050 - تطوير ونمذجة المسار الاستراتيجي مع مؤسسة السبيعي الخيرية,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Cost Center,8026060 - تقديم خدمات لوجستية لمنظمة أشوكا الوطن العربي,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برامج ومبادرات المسؤولية الاجتماعية,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
-Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
+Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,48600.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,Rental of banquet halls and meetings - 520602 - ايجار قاعات حفلات وملتقيات,520602,0.0
 Overall,Overall,Cost of Goods Sold,Roll up and pop up printing - 521103 - طباعة رول أب وبوب أب,521103,327541.8
@@ -5586,9 +5586,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Re-exit visa - 610204 - رسوم تأشيرة خروج وعودة,610204,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Re-exit visa - 610204 - رسوم تأشيرة خروج وعودة,610204,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Re-exit visa - 610204 - رسوم تأشيرة خروج وعودة,610204,0.0
-Overall,Overall,Operating Expense,rent - 630101 - ايجارات,630101,216502.01
+Overall,Overall,Operating Expense,rent - 630101 - ايجارات,630101,227369.01
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,rent - 630101 - ايجارات,630101,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,rent - 630101 - ايجارات,630101,216502.01
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,rent - 630101 - ايجارات,630101,227369.01
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,rent - 630101 - ايجارات,630101,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,rent - 630101 - ايجارات,630101,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,rent - 630101 - ايجارات,630101,0.0
