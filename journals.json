@@ -9994,6 +9994,25 @@
         "created_by_name":"Mohammed Azhar"
     },
     {
+        "journal_id":"5975823000005989269",
+        "journal_date":"2026-04-27",
+        "entry_number":"JE -000749",
+        "reference_number":"TT-202604-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202604-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":278187.96,
+        "bcy_total":278187.96,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:59+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
         "journal_id":"5975823000003751002",
         "journal_date":"2026-04-28",
         "entry_number":"JE -000505",
@@ -10505,6 +10524,25 @@
         "last_modified_time":"2026-12-08T15:55:43+0300",
         "created_by_id":"5975823000000105007",
         "created_by_name":"Mohammed Azhar"
+    },
+    {
+        "journal_id":"5975823000005989300",
+        "journal_date":"2026-05-27",
+        "entry_number":"JE -000750",
+        "reference_number":"TT-202605-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202605-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":278187.96,
+        "bcy_total":278187.96,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:58+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
     },
     {
         "journal_id":"5975823000003954001",
@@ -11039,6 +11077,63 @@
         "created_by_name":"Mohammed Azhar"
     },
     {
+        "journal_id":"5975823000005989331",
+        "journal_date":"2026-06-25",
+        "entry_number":"JE -000751",
+        "reference_number":"TT-202606-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202606-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:58+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
+        "journal_id":"5975823000005989362",
+        "journal_date":"2026-06-25",
+        "entry_number":"JE -000752",
+        "reference_number":"TT-202607-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202607-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:43:31+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
+        "journal_id":"5975823000006000583",
+        "journal_date":"2026-06-25",
+        "entry_number":"REV - JE -752",
+        "reference_number":"TT-202607-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Reverse entry of JE -000752",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:43:32+0300",
+        "created_by_id":"5975823000000118001",
+        "created_by_name":"Anas Alkhuzaei"
+    },
+    {
         "journal_id":"5975823000004137002",
         "journal_date":"2026-06-28",
         "entry_number":"JE -000566",
@@ -11569,6 +11664,25 @@
         "last_modified_time":"2026-12-08T15:56:40+0300",
         "created_by_id":"5975823000000105007",
         "created_by_name":"Mohammed Azhar"
+    },
+    {
+        "journal_id":"5975823000006000681",
+        "journal_date":"2026-07-27",
+        "entry_number":"JE -000757",
+        "reference_number":"TT-202607-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202607-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:43:59+0300",
+        "created_by_id":"5975823000000118001",
+        "created_by_name":"Anas Alkhuzaei"
     },
     {
         "journal_id":"5975823000004313001",
@@ -12160,6 +12274,25 @@
         "created_by_name":"Mohammed Azhar"
     },
     {
+        "journal_id":"5975823000005989393",
+        "journal_date":"2026-08-27",
+        "entry_number":"JE -000753",
+        "reference_number":"TT-202608-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202608-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:57+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
         "journal_id":"5975823000004577001",
         "journal_date":"2026-08-28",
         "entry_number":"JE -000635",
@@ -12614,6 +12747,25 @@
         "last_modified_time":"2026-12-08T15:57:23+0300",
         "created_by_id":"5975823000000105007",
         "created_by_name":"Mohammed Azhar"
+    },
+    {
+        "journal_id":"5975823000005989424",
+        "journal_date":"2026-09-27",
+        "entry_number":"JE -000754",
+        "reference_number":"TT-202609-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202609-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":254757.24,
+        "bcy_total":254757.24,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:56+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
     },
     {
         "journal_id":"5975823000004847001",
@@ -13224,6 +13376,25 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005989455",
+        "journal_date":"2026-10-27",
+        "entry_number":"JE -000755",
+        "reference_number":"TT-202610-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202610-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":270035.01,
+        "bcy_total":270035.01,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:55+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
         "journal_id":"5975823000005261001",
         "journal_date":"2026-10-28",
         "entry_number":"JE -000681",
@@ -13737,6 +13908,25 @@
         "created_by_name":"Kareem Maged"
     },
     {
+        "journal_id":"5975823000005989490",
+        "journal_date":"2026-11-26",
+        "entry_number":"JE -000756",
+        "reference_number":"TT-202611-Staff Salary Reallocation",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"TT-202611-Staff Salary Reallocation",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":273090.56,
+        "bcy_total":273090.56,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:37:54+0300",
+        "created_by_id":"5975823000005048003",
+        "created_by_name":"Mohammad Abughanieh"
+    },
+    {
         "journal_id":"5975823000005679007",
         "journal_date":"2026-11-28",
         "entry_number":"JE -000714",
@@ -14229,6 +14419,25 @@
         "last_modified_time":"2026-12-23T17:05:04+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000005996025",
+        "journal_date":"2026-12-27",
+        "entry_number":"Payroll-21",
+        "reference_number":"",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"Regular Payroll Journal for Pay Period (01 Dec 2026 - 31 Dec 2026)",
+        "journal_type":"both",
+        "entity_type":"payroll_journal",
+        "total":240042.53,
+        "bcy_total":240042.53,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-27T12:44:36+0300",
+        "created_by_id":"5975823000000658095",
+        "created_by_name":"Ahmed Alkhanbashi"
     },
     {
         "journal_id":"5975823000005906187",
