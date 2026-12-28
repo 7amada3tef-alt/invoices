@@ -147,7 +147,7 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
-Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,9110677.93
+Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,9292365.06
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -177,7 +177,7 @@ Cost Center,8025120 - مشروع تقديم خدمات استشارية لأكا
 Cost Center,8026010 - تأسيس وحدة الاستثمار الاجتماعي مع جمعية متلازمة النجاح,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8026020 - التأهيل للتوظيف,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,601584.09
 Cost Center,8026030 - حاضنة أثر الطاقة الاجتماعية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
-Cost Center,8026040 - مهارات المستقبل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1403562.87
+Cost Center,8026040 - مهارات المستقبل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1585250.0
 Cost Center,8026050 - تطوير ونمذجة المسار الاستراتيجي مع مؤسسة السبيعي الخيرية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8026060 - تقديم خدمات لوجستية لمنظمة أشوكا الوطن العربي,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,17906.12
 Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برامج ومبادرات المسؤولية الاجتماعية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -554,7 +554,7 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,coaches fees - 520111 - اتعاب مدربين,520111,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,coaches fees - 520111 - اتعاب مدربين,520111,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,coaches fees - 520111 - اتعاب مدربين,520111,0.0
-Overall,Overall,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,1211577.5
+Overall,Overall,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,1216577.5
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,0.0
 Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,0.0
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,0.0
@@ -578,7 +578,7 @@ Cost Center,8025060 - مجموعات عمل التطوع التكافلي,Cost o
 Cost Center,8025070 - سفر الإفطار في الحرم المكي,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,150000.0
 Cost Center,8025080 - سوق الدار,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,0.0
 Cost Center,8025090 - هاكاثون الوعي المعرفي,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,20500.0
-Cost Center,8025100 - مشروع منظومة عمل إدارة دراسات الحالة,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,16188.0
+Cost Center,8025100 - مشروع منظومة عمل إدارة دراسات الحالة,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,21188.0
 Cost Center,8025110 - مشروع خارطة الاستثمار الاجتماعي في قطاع الشباب,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,0.0
 Cost Center,8025120 - مشروع تقديم خدمات استشارية لأكاديمية الفوزان,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,40000.0
 Cost Center,8026010 - تأسيس وحدة الاستثمار الاجتماعي مع جمعية متلازمة النجاح,Cost of Goods Sold,Consultants fees - 520101 - اتعاب مستشارين,520101,20000.0
