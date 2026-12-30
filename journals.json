@@ -14440,6 +14440,25 @@
         "created_by_name":"Ahmed Alkhanbashi"
     },
     {
+        "journal_id":"5975823000006056001",
+        "journal_date":"2026-12-30",
+        "entry_number":"JE -000759",
+        "reference_number":"مخصص نهاية الخدمة",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"مخصص نهاية الخدمة",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":8482.97,
+        "bcy_total":8482.97,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-30T15:20:14+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
         "journal_id":"5975823000005906187",
         "journal_date":"2026-12-31",
         "entry_number":"JE -000743",
