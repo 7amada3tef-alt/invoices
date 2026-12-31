@@ -2922,9 +2922,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Aathar Adm. Expenses - 630120 - مصاريف اثار الادارية,630120,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Aathar Adm. Expenses - 630120 - مصاريف اثار الادارية,630120,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Aathar Adm. Expenses - 630120 - مصاريف اثار الادارية,630120,0.0
-Overall,Overall,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,3246.87
+Overall,Overall,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,3542.04
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,3246.87
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,3542.04
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
@@ -3699,9 +3699,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Currency exchange difference - 630109 - فروقات صرف عملات,630109,0.0
-Overall,Overall,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29284.45
+Overall,Overall,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,30508.92
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,29238.09
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,30462.56
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
@@ -3736,9 +3736,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Depreciation - Computers - 810007 - اهلاك اجهزة حاسب الي,810007,0.0
-Overall,Overall,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,1860.81
+Overall,Overall,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,1996.59
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,1944.9
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,2080.68
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
@@ -3773,9 +3773,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Depreciation - Electrical Devices - 810006 - اهلاك اجهزة كهربائية,810006,0.0
-Overall,Overall,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.62
+Overall,Overall,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,10051.32
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,9667.62
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,10051.32
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
@@ -3810,9 +3810,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Depreciation - Furniture - 810008 - اهلاك الاثاث والمفروشات,810008,0.0
-Overall,Overall,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,55178.03
+Overall,Overall,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,58650.7
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,26098.97
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,27754.19
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Depreciation - Lease bulding Improvements - 810009 - اهلاك تحسينات مباني مستأجرة,810009,0.0
@@ -3921,9 +3921,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Domain & Hosting subscription - 621403 - اشتراك دومين و هوستينق,621403,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Domain & Hosting subscription - 621403 - اشتراك دومين و هوستينق,621403,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Domain & Hosting subscription - 621403 - اشتراك دومين و هوستينق,621403,0.0
-Overall,Overall,Operating Expense,electiricity  - 630102 - كهرباء,630102,13216.72
+Overall,Overall,Operating Expense,electiricity  - 630102 - كهرباء,630102,13555.81
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,13216.72
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,13555.81
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,electiricity  - 630102 - كهرباء,630102,0.0
