@@ -147,7 +147,7 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Income,Private Sector Related Party Sales -  مبيعات القطاع الخاص لاطراف ذات علاقة,416,0.0
-Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,9292365.06
+Overall,Overall,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,9551062.93
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -177,7 +177,7 @@ Cost Center,8025120 - مشروع تقديم خدمات استشارية لأكا
 Cost Center,8026010 - تأسيس وحدة الاستثمار الاجتماعي مع جمعية متلازمة النجاح,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8026020 - التأهيل للتوظيف,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,601584.09
 Cost Center,8026030 - حاضنة أثر الطاقة الاجتماعية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
-Cost Center,8026040 - مهارات المستقبل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1585250.0
+Cost Center,8026040 - مهارات المستقبل,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,1843947.87
 Cost Center,8026050 - تطوير ونمذجة المسار الاستراتيجي مع مؤسسة السبيعي الخيرية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
 Cost Center,8026060 - تقديم خدمات لوجستية لمنظمة أشوكا الوطن العربي,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,17906.12
 Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برامج ومبادرات المسؤولية الاجتماعية,Operating Income,Private Sector Sales - مبيعات القطاع الخاص,412,0.0
@@ -1701,8 +1701,8 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Cost of Goods Sold,Marketing commission - 530107 - عمولات تسويق,530107,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Cost of Goods Sold,Marketing commission - 530107 - عمولات تسويق,530107,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Cost of Goods Sold,Marketing commission - 530107 - عمولات تسويق,530107,0.0
-Overall,Overall,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,336787.65
-Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,336787.65
+Overall,Overall,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,360313.65
+Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,360313.65
 Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,0.0
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Cost of Goods Sold,Medical insurance - 510104 - تامين طبي,510104,0.0
@@ -2959,9 +2959,9 @@ Cost Center,8026070 - الاتفاقية الإطارية لتنفيذ برام�
 Cost Center,8026080 - مشروع  تنظيم حفل تخرج الدفعة الثانية من برنامج مصنع الابتكار,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
 Cost Center,8026090 - مشروع نموذج تشغيل وحدات التوظيف لتأهيل وتوظيف مستفيدي الضمان الاجتماعي,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
 Cost Center,8026100 - تأهيل وتنفعيل التطوع للطلاب - رائد,Operating Expense,Amortization - Softwares - 820001 - اطفاء برامج الحاسب الالي,820001,0.0
-Overall,Overall,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,287625.37
+Overall,Overall,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,323578.54
 Cost Center,8000010 - تسوية مراكز التكلفة تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,0.0
-Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,287625.37
+Cost Center,8000011 - المصاريف العمومية والادارية تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,323578.54
 Cost Center,8000020 - مصاريف بيعية وتسويقية تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,0.0
 Cost Center,8000030 - تدريب وتطوير تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,0.0
 Cost Center,8000040 - مكتب ادارة المشاريع تكامل,Operating Expense,Annual bonus - 630201 - مكافأة سنوية,630201,0.0

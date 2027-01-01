@@ -3,12 +3,12 @@
   "message": "success",
   "balance_sheet": [
     {
-      "total": 6353346.69,
+      "total": 6627323.24,
       "total_label": "TOTAL ASSETS",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 6121118.02,
+          "total": 6395094.57,
           "total_label": "Total Current Assets",
           "previous_values": [],
           "account_transactions": [
@@ -161,12 +161,12 @@
               "previous_total": []
             },
             {
-              "total": 813939.65,
+              "total": 1111442.2,
               "previous_values": [],
               "account_transactions": [
                 {
                   "total_sub_account": 0.0,
-                  "total": 813939.65,
+                  "total": 1111442.2,
                   "account_id": "5975823000000000364",
                   "depth": 0,
                   "previous_values": [],
@@ -184,7 +184,7 @@
               "previous_total": []
             },
             {
-              "total": 5232738.05,
+              "total": 5209212.05,
               "previous_values": [],
               "account_transactions": [
                 {
@@ -202,7 +202,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 164677.51,
+                  "total": 141151.51,
                   "account_id": "5975823000000102681",
                   "depth": 0,
                   "previous_values": [],
@@ -630,17 +630,17 @@
       "previous_total": []
     },
     {
-      "total": 6353346.69,
+      "total": 6627323.24,
       "total_label": "TOTAL LIABILITIES & EQUITIES",
       "previous_values": [],
       "account_transactions": [
         {
-          "total": 1379791.94,
+          "total": 1454549.79,
           "total_label": "Total Liabilities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": 1196865.96,
+              "total": 1271623.81,
               "total_label": "Total Current Liabilities",
               "previous_values": [],
               "account_transactions": [
@@ -660,7 +660,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 287625.37,
+                  "total": 323578.54,
                   "account_id": "5975823000000102813",
                   "depth": 0,
                   "previous_values": [],
@@ -699,7 +699,7 @@
                 },
                 {
                   "total_sub_account": 0.0,
-                  "total": 273766.83,
+                  "total": 312571.51,
                   "account_id": "5975823000000091049",
                   "depth": 0,
                   "previous_values": [],
@@ -766,12 +766,12 @@
           "previous_total": []
         },
         {
-          "total": 4973554.75,
+          "total": 5172773.45,
           "total_label": "Total Equities",
           "previous_values": [],
           "account_transactions": [
             {
-              "total": -425570.56,
+              "total": -226351.86,
               "account_id": "",
               "previous_values": [],
               "name": "Current Year Earnings",
@@ -831,12 +831,12 @@
     "is_already_scheduled": false,
     "report_type": "balance_sheet",
     "applied_filter": "TransactionDate.Today",
-    "as_of_date": "2026-12-31",
-    "to_date": "2026-12-31",
+    "as_of_date": "2027-01-01",
+    "to_date": "2027-01-01",
     "previous_date_range": [],
     "is_for_date_range": "true",
     "show_rows": "non_zero",
-    "last_accessed_time_formatted": "31 Dec 2026 08:03 PM",
+    "last_accessed_time_formatted": "01 Jan 2027 08:10 PM",
     "select_columns": [
       {
         "field": "name",
@@ -865,9 +865,9 @@
     },
     "date_range_list": [
       {
-        "date_range_label": "31 Dec 2026",
-        "from_date": "2026-12-31",
-        "to_date": "2026-12-31"
+        "date_range_label": "01 Jan 2027",
+        "from_date": "2027-01-01",
+        "to_date": "2027-01-01"
       }
     ],
     "sort_column": "account",

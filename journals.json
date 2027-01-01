@@ -14514,5 +14514,43 @@
         "last_modified_time":"2026-12-23T16:34:22+0300",
         "created_by_id":"5975823000004746001",
         "created_by_name":"Kareem Maged"
+    },
+    {
+        "journal_id":"5975823000006083003",
+        "journal_date":"2026-12-31",
+        "entry_number":"JE -000760",
+        "reference_number":"مكافاة موظفين مستحقة - 2026-2027",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"مكافاة موظفين مستحقة - 2026-2027",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":35953.17,
+        "bcy_total":35953.17,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-31T20:28:39+0300",
+        "created_by_id":"",
+        "created_by_name":""
+    },
+    {
+        "journal_id":"5975823000006083021",
+        "journal_date":"2026-12-31",
+        "entry_number":"JE -000761",
+        "reference_number":"اطفاء مصروف االتأمين الطبي للموظفين من 02-07-2026 الى 30-06-2027",
+        "currency_id":"5975823000000091149",
+        "status":"published",
+        "notes":"اطفاء مصروف االتأمين الطبي للموظفين من 02-07-2026 الى 30-06-2027",
+        "journal_type":"both",
+        "entity_type":"journal",
+        "total":23526.0,
+        "bcy_total":23526.0,
+        "tags":[
+
+        ],
+        "last_modified_time":"2026-12-31T20:33:48+0300",
+        "created_by_id":"",
+        "created_by_name":""
     }
 ]
